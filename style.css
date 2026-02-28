@@ -1,0 +1,16 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+#process {
+  margin-top: 15px;
+  color: blue;
+  font-weight: bold;
+}
+
+#result {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
